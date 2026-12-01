@@ -1,0 +1,12 @@
+RETO ESTRUCTURAL: GUERREROS DE LA INGENIERÍA — EDICIÓN 8 MINUTOS
+
+1. Extrae TODOS los archivos del ZIP en una carpeta de tu computador Windows.
+2. Requisito: Python 3 instalado (https://www.python.org/downloads/). No requiere bibliotecas adicionales ni internet durante la partida.
+3. Abre INICIAR_WINDOWS.bat (o en una terminal de la carpeta: python servidor.py). Se abrirá http://localhost:8765 en el navegador del docente.
+4. Permite acceso de Python en REDES PRIVADAS si Windows muestra una solicitud de firewall. No habilites redes públicas ni redirecciones de puertos.
+5. Todos los participantes deben conectarse a la misma red Wi-Fi/LAN. Comparte con ellos la dirección IP que imprime la ventana del servidor (por ejemplo http://192.168.1.12:8765, NO localhost), más el código creado por el docente. Algunas redes universitarias aíslan dispositivos; si es el caso, usa una red privada compartida o solicita ayuda a TI.
+6. Crea sala, espera a que entren 2, 4, 6, 8 o 10 jugadores; las parejas se forman por orden de llegada. Inicia carrera. En otra pestaña abre el tablero de espectador (botón Abrir tablero), o usa Modo transmisión. El anfitrión no cuenta como jugador. Comparte/proyecta la ventana del navegador.
+7. Cada ronda dura 60 s: 50 s para responder y 10 s para revisar. 8 rondas = 8 minutos exactos desde el inicio. Los dos alumnos pueden discutir; la primera respuesta enviada por su pareja queda registrada. Las respuestas correctas mueven 1 o 2 casillas. Gana el máximo puntaje, con desempate por menor tiempo acumulado de aciertos; empates exactos comparten victoria. 12 es la meta máxima. Los resultados aparecen al terminar la última ronda.
+8. No cierres la ventana de servidor. Para otra partida crea una nueva sala. Las salas se guardan solamente en memoria; cerrar el servidor las elimina. No compartas información personal; usa apodos. Esta versión LAN no sustituye ni modifica el sitio público anterior.
+
+FUENTE: Enciclopedia Broto de patologías de la construcción, capítulo Patología de los elementos estructurales (paginación impresa). Fotografías: p. 37 (PDF 986) y p. 70 (PDF 1018), recortes de la copia facilitada para uso académico. Preguntas y opciones: adaptación didáctica original. Edita preguntas.json si necesitas cambiar los enunciados, sin cambiar el número de rondas o la suma de puntos para conservar la duración y la meta.
